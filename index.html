@@ -68,6 +68,15 @@
   <footer>
     &copy; 2026 My Deliver Hutbay. All rights reserved.
   </footer>
-
+<script>
+  (function () {
+    const params = new URLSearchParams(window.location.search);
+    const productId = params.get("product");
+    if (productId) {
+      window.location.href = "mydeliver://product/" + encodeURIComponent(productId);
+    }
+  })();
+</script>
+  
 </body>
 </html>
