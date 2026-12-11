@@ -25,7 +25,7 @@
     .badge { background: #F59E0B; color: #064E3B; font-weight: bold; padding: 5px 14px; border-radius: 20px; font-size: 13px; display: inline-block; margin-bottom: 12px; }
     h1 { font-size: 32px; margin-bottom: 10px; }
     header p { font-size: 15px; opacity: 0.9; max-width: 420px; margin: 0 auto 24px; }
-    .btn-download { background: #F59E0B; color: #064E3B; text-decoration: none; font-weight: 800; font-size: 16px; padding: 14px 28px; border-radius: 12px; display: inline-block; }
+    .btn-download { background: #F59E0B; color: #064E3B; text-decoration: none; font-weight: 800; font-size: 16px; padding: 14px 28px; border-radius: 12px; display: inline-block; border: none; cursor: pointer; }
     .container { max-width: 480px; margin: 24px auto; padding: 0 16px; }
     .card { background: #FFFFFF; border-radius: 16px; padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); text-align: left; }
     .card h2, .card h3 { color: #064E3B; margin-bottom: 8px; font-size: 18px; }
@@ -68,7 +68,8 @@
     <div class="badge">Hutbay, Little Andaman</div>
     <h1>MY DELIVER</h1>
     <p>Groceries, daily essentials, aur local parcels seedha aapke ghar tak – fast aur reliable delivery.</p>
-    <a href="https://github.com/suvajitbiswas203-bot/My-delivery-/releases/latest/download/My.Deliver.apk" class="btn-download">Download Android App (APK)</a>
+    <button onclick="downloadApk()" class="btn-download">Download Android App (APK)</button>
+    <iframe id="dlFrame" style="display:none;"></iframe>
   </header>
 
   <div class="container">
@@ -121,6 +122,10 @@
   </footer>
 
   <script>
+    function downloadApk() {
+      document.getElementById('dlFrame').src = "https://github.com/suvajitbiswas203-bot/My-delivery-/releases/latest/download/My.Deliver.apk";
+    }
+
     (function () {
       const params = new URLSearchParams(window.location.search);
       const productId = params.get("product");
