@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://suvajitbiswas203-bot.github.io/Mydelivery-website/sitemap.xml
+Sitemap: https://mydeliverhutbay.in/sitemap.xml
